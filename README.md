@@ -4,7 +4,7 @@
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Student+Developer+%F0%9F%92%BB;Full-stack+curiosity%2C+frontend+craft;Always+building+something+new" alt="Typing SVG"/></a>
 
   <p>
-    <a href="https://setunlabs.ai"><img src="https://img.shields.io/badge/Portfolio-SetunLabs.AI-0d1117?style=for-the-badge&logo=google-chrome&logoColor=58a6ff" alt="Portfolio"/></a>
+    <a href="https://tlivingston.io/"><img src="https://img.shields.io/badge/Portfolio-tlivingston.io-0d1117?style=for-the-badge&logo=google-chrome&logoColor=58a6ff" alt="Portfolio"/></a>
     <a href="https://x.com/jinzurei"><img src="https://img.shields.io/badge/X-@jinzurei-0d1117?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
     <img src="https://komarev.com/ghpvc/?username=jinzurei&style=for-the-badge&color=0d1117&label=PROFILE+VIEWS" alt="Profile views"/>
   </p>
@@ -17,7 +17,7 @@
 Student developer working across the stack — from WebGL graphics and frontend design to Python tooling and systems languages. I like projects that mix craft with curiosity: botanical search engines, librarian-curated bookshelves, and everything in between.
 
 - Currently sharpening: **frontend engineering** and **graphics programming**
-- Portfolio: **[SetunLabs.AI](https://setunlabs.ai)**
+- Portfolio: **[tlivingston.io](https://tlivingston.io/)**
 - Find me on X: **[@jinzurei](https://x.com/jinzurei)**
 
 ---
@@ -51,18 +51,11 @@ Student developer working across the stack — from WebGL graphics and frontend 
 
 <div align="center">
   <a href="https://github.com/jinzurei/digital-herbarium">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jinzurei&repo=digital-herbarium&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="Digital Herbarium"/>
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=jinzurei&repo=digital-herbarium&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="Digital Herbarium"/>
   </a>
   <a href="https://github.com/jinzurei/librarians-shelf">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jinzurei&repo=librarians-shelf&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="The Librarian's Shelf"/>
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=jinzurei&repo=librarians-shelf&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="The Librarian's Shelf"/>
   </a>
-</div>
-
-<div align="center">
-
-| 🌿 [Digital Herbarium](https://jinzurei.github.io/digital-herbarium/) — plant search & discovery powered by the Trefle API | 📚 [The Librarian's Shelf](https://jinzurei.github.io/librarians-shelf/) — a librarian-curated book recommendation blog |
-| --- | --- |
-
 </div>
 
 ---
@@ -70,27 +63,27 @@ Student developer working across the stack — from WebGL graphics and frontend 
 ### GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jinzurei&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" height="165" alt="GitHub stats"/>
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=jinzurei&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" height="165" alt="GitHub stats"/>
   <img src="https://streak-stats.demolab.com?user=jinzurei&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=3fb950&currStreakLabel=58a6ff" height="165" alt="GitHub streak"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jinzurei&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" alt="Top languages"/>
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jinzurei&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" alt="Top languages"/>
 </div>
 
 ---
-
-### Latest from X
-
-<!-- X-RECENT:START -->
-*Live feed coming soon — follow [@jinzurei](https://x.com/jinzurei) in the meantime.*
-<!-- X-RECENT:END -->
 
 ### X Highlights
 
 <!-- X-HIGHLIGHTS:START -->
 *Live feed coming soon — follow [@jinzurei](https://x.com/jinzurei) in the meantime.*
 <!-- X-HIGHLIGHTS:END -->
+
+### Latest from X
+
+<!-- X-RECENT:START -->
+*Live feed coming soon — follow [@jinzurei](https://x.com/jinzurei) in the meantime.*
+<!-- X-RECENT:END -->
 
 ---
 
