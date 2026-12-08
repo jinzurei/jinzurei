@@ -129,7 +129,7 @@ Artist & programmer with a professional background in **AI** - CS major working 
 | <a href="https://x.com/jinzurei/status/2122152738218016811"><img src="assets/x-media/2122152738218016811_photos.gif" width="360"/></a> |
 | <sub>[View post](https://x.com/jinzurei/status/2122152738218016811) · 3 likes · 0 reposts</sub> |
 
-More at [@jinzurei](https://x.com/jinzurei/highlights)
+More at [@jinzurei](https://x.com/jinzurei/highlights) · [interactive gallery ↗](https://jinzurei.github.io/jinzurei/media/)
 <!-- X-HIGHLIGHTS:END -->
 
 ---

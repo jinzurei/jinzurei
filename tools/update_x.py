@@ -25,6 +25,8 @@ from pathlib import Path
 README = Path("README.md")
 HIGHLIGHTS_FILE = Path("highlights.txt")
 MEDIA_DIR = Path("assets/x-media")
+GALLERY_FILE = Path("media/index.html")
+GALLERY_URL = "https://jinzurei.github.io/jinzurei/media/"
 FX_URL = "https://api.fxtwitter.com/status/{}"
 MAX_RECENT = 10
 GIF_WIDTH = 400
@@ -244,6 +246,126 @@ def replace_section(readme, tag, body):
     return pattern.sub(rf"\g<1>{body}\g<2>", readme)
 
 
+GALLERY_TEMPLATE = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Jin · X Highlights Gallery</title>
+<style>
+:root { --bg:#0d1117; --panel:#161b22; --border:#30363d; --text:#f0f6fc; --muted:#8b949e; --teal:#2DD4BF; --ember:#F26B3A; }
+* { box-sizing: border-box; }
+body { background:var(--bg); color:var(--text); font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; margin:0 auto; padding:2rem 1rem; max-width:860px; }
+h1 { background:linear-gradient(90deg,var(--ember),var(--teal)); -webkit-background-clip:text; background-clip:text; color:transparent; margin:0 0 .25rem; }
+.sub { color:var(--muted); margin-top:0; }
+h2 { color:var(--ember); border-bottom:1px solid var(--border); padding-bottom:.3rem; margin-top:2rem; }
+a { color:var(--teal); }
+.card { background:var(--panel); border:1px solid var(--border); border-radius:10px; margin:1rem 0; overflow:hidden; }
+.head { padding:.6rem .9rem; border-bottom:1px solid var(--border); display:flex; gap:.5rem; align-items:center; font-size:.9rem; }
+.head img { border-radius:50%; }
+.muted { color:var(--muted); }
+.body { padding:.9rem; line-height:1.45; white-space:pre-wrap; }
+.media { position:relative; }
+.strip { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; }
+.strip::-webkit-scrollbar { display:none; }
+.strip > * { flex:0 0 100%; scroll-snap-align:center; }
+.strip img, .strip video { width:100%; display:block; background:#010409; }
+button.nav { position:absolute; top:50%; transform:translateY(-50%); background:rgba(13,17,23,.75); color:var(--teal); border:1px solid var(--border); border-radius:50%; width:38px; height:38px; cursor:pointer; font-size:20px; line-height:1; }
+button.nav:hover { border-color:var(--teal); }
+.prev { left:10px; } .next { right:10px; }
+.dots { text-align:center; padding:.45rem 0; }
+.dots span { display:inline-block; width:8px; height:8px; margin:0 4px; border-radius:50%; background:var(--border); cursor:pointer; }
+.dots span.on { background:var(--teal); }
+.meta { padding:.55rem .9rem; border-top:1px solid var(--border); color:var(--muted); font-size:.82rem; }
+footer { color:var(--muted); margin-top:2.5rem; font-size:.85rem; text-align:center; }
+</style>
+</head>
+<body>
+<h1>X Highlights</h1>
+<p class="sub">Interactive gallery for <a href="https://github.com/jinzurei">github.com/jinzurei</a> - arrows, swipe, and real video playback. Regenerated hourly from highlights.txt.</p>
+__CONTENT__
+<footer><a href="https://github.com/jinzurei/jinzurei">profile repo</a> · <a href="https://x.com/jinzurei/highlights">highlights on X</a></footer>
+<script>
+document.querySelectorAll('.card').forEach(function (card) {
+  var strip = card.querySelector('.strip');
+  if (!strip || strip.children.length < 2) return;
+  var items = strip.children.length;
+  var prev = card.querySelector('.prev');
+  var next = card.querySelector('.next');
+  var dots = card.querySelectorAll('.dots span');
+  function current() { return Math.round(strip.scrollLeft / strip.clientWidth); }
+  function go(i) {
+    var idx = ((i % items) + items) % items;
+    strip.scrollTo({ left: idx * strip.clientWidth, behavior: 'smooth' });
+  }
+  if (prev) prev.addEventListener('click', function () { go(current() - 1); });
+  if (next) next.addEventListener('click', function () { go(current() + 1); });
+  dots.forEach(function (d, i) { d.addEventListener('click', function () { go(i); }); });
+  strip.addEventListener('scroll', function () {
+    dots.forEach(function (d, i) { d.classList.toggle('on', i === current()); });
+  });
+});
+</script>
+</body>
+</html>
+"""
+
+
+def render_gallery(groups_tweets):
+    """Write media/index.html: an interactive gallery of the highlight
+    posts with real arrow/swipe carousels and <video> playback - all the
+    things GitHub markdown sanitizes away."""
+    import html as H
+
+    sections = []
+    for name, tweets in groups_tweets:
+        cards = []
+        for t in tweets:
+            author = t.get("author") or {}
+            media_items = []
+            m = t.get("media") or {}
+            for p in m.get("photos") or []:
+                media_items.append(f'<img src="{p["url"]}" alt="post media"/>')
+            for v in m.get("videos") or []:
+                src = v.get("url") or ""
+                poster = v.get("thumbnail_url") or ""
+                media_items.append(
+                    f'<video controls playsinline preload="metadata" '
+                    f'poster="{poster}" src="{src}"></video>'
+                )
+            strip = ""
+            if media_items:
+                nav = ""
+                if len(media_items) > 1:
+                    dots = "".join(
+                        f'<span class="{"on" if i == 0 else ""}"></span>'
+                        for i in range(len(media_items))
+                    )
+                    nav = (
+                        '<button class="nav prev" aria-label="previous">&#8249;</button>'
+                        '<button class="nav next" aria-label="next">&#8250;</button>'
+                        f'<div class="dots">{dots}</div>'
+                    )
+                strip = f'<div class="media"><div class="strip">{"".join(media_items)}</div>{nav}</div>'
+            text = H.escape(" ".join((t.get("text") or "").split()))
+            stats = f'{t.get("likes", 0)} likes · {t.get("retweets", 0)} reposts'
+            cards.append(
+                f'<div class="card">\n'
+                f'<div class="head"><img src="{author.get("avatar_url", "")}" width="28" alt=""/>'
+                f'<strong>{H.escape(author.get("name") or "Jin")}</strong>'
+                f'<span class="muted">@{H.escape(author.get("screen_name") or "jinzurei")}'
+                f' · {fmt_date(t.get("created_at", ""))}</span></div>\n'
+                f'<div class="body">{text}</div>\n{strip}\n'
+                f'<div class="meta"><a href="{t["url"]}">View on X</a> · {stats}</div>\n</div>'
+            )
+        if cards:
+            heading = H.escape(name) if name else "Highlights"
+            sections.append(f"<h2>{heading}</h2>\n" + "\n".join(cards))
+
+    GALLERY_FILE.parent.mkdir(parents=True, exist_ok=True)
+    GALLERY_FILE.write_text(GALLERY_TEMPLATE.replace("__CONTENT__", "\n".join(sections)))
+
+
 def feed_status_ids(feed_url):
     raw = fetch(feed_url)
     root = ET.fromstring(raw)
@@ -315,6 +437,7 @@ def main():
     # top 5 own posts by likes from the feed (auto-updating).
     if highlight_ids:
         parts = []
+        groups_tweets = []
         for name, urls in groups:
             tweets = []
             for u in urls:
@@ -325,6 +448,7 @@ def main():
                 if t and not is_bare_link(t.get("text")):
                     tweets.append(t)
             if tweets:
+                groups_tweets.append((name, tweets))
                 tables = [
                     render_card_table(tweets[i : i + 2])
                     for i in range(0, len(tweets), 2)
@@ -334,6 +458,9 @@ def main():
                     group_md = f"#### {name}\n\n{group_md}"
                 parts.append(group_md)
         body = "\n\n".join(parts) if parts else ""
+        if groups_tweets:
+            render_gallery(groups_tweets)
+            print("gallery: rendered media/index.html")
     elif feed_tweets:
         top = sorted(feed_tweets, key=lambda t: t.get("likes") or 0, reverse=True)[:5]
         body = "\n\n".join(
@@ -342,7 +469,10 @@ def main():
     else:
         body = ""
     if body:
-        body += '\n\nMore at [@jinzurei](https://x.com/jinzurei/highlights)'
+        body += (
+            f'\n\nMore at [@jinzurei](https://x.com/jinzurei/highlights)'
+            f' · [interactive gallery ↗]({GALLERY_URL})'
+        )
         readme = replace_section(readme, "X-HIGHLIGHTS", body)
         print("highlights: rendered")
 
