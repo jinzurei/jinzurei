@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Jin%20%C2%B7%20jinzurei&fontSize=40&fontColor=f0f6fc&fontAlignY=32&desc=AI%20Practitioner%20%C2%B7%20CS%20Major%20%C2%B7%20Founder%20of%20Setun%20Labs&descAlignY=55&descSize=16&color=0:C2410C,100:0D9488" width="100%" alt="Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Jin%20%C2%B7%20jinzurei&fontSize=40&fontColor=f0f6fc&fontAlignY=32&desc=AI%20Practitioner%20%C2%B7%20CS%20Major&descAlignY=55&descSize=16&color=0:C2410C,100:0D9488" width="100%" alt="Header"/>
 </div>
 
 <div align="center">
@@ -17,11 +17,10 @@
 
 ### About Me
 
-Artist & programmer with a professional background in **AI** - CS major, founder of [Setun Labs](https://setunlabs.ai), and working toward a career in AI/ML engineering. I build across the stack (Python, C#, JavaScript, WebGL, and more) and care about cognitive freedom, open tools, and technology that keeps people connected. Never doom, always bloom.
+Artist & programmer with a professional background in **AI** - CS major working toward a career in AI/ML engineering. I build across the stack (Python, C#, JavaScript, WebGL, and more) and care about cognitive freedom, open tools, and technology that keeps people connected. Never doom, always bloom.
 
 - Focus: **AI/ML, agents, and developer tooling**
 - Portfolio: **[tlivingston.io](https://tlivingston.io/)**
-- Founder: **[Setun Labs](https://setunlabs.ai)**
 - Find me on X: **[@jinzurei](https://x.com/jinzurei)**
 
 ---
