@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Jin%20%C2%B7%20jinzurei&fontSize=40&fontColor=c9d1d9&fontAlignY=32&desc=Student%20Developer%20%E2%80%94%20Python%20%C2%B7%20C%23%20%C2%B7%20JavaScript%20%C2%B7%20WebGL&descAlignY=55&descSize=16&color=0:0d1117,100:1f6feb" width="100%" alt="Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Jin%20%C2%B7%20jinzurei&fontSize=40&fontColor=c9d1d9&fontAlignY=32&desc=AI%20Practitioner%20%C2%B7%20CS%20Major%20%C2%B7%20Founder%20of%20Setun%20Labs&descAlignY=55&descSize=16&color=0:0d1117,100:1f6feb" width="100%" alt="Header"/>
 
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Student+Developer+%F0%9F%92%BB;Full-stack+curiosity%2C+frontend+craft;Always+building+something+new" alt="Typing SVG"/></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=AI+professional+%26+CS+major;Founder+of+Setun+Labs;Artist+%2F+Programmer;Never+doom%2C+always+bloom+%F0%9F%8C%BB" alt="Typing SVG"/></a>
 
   <p>
     <a href="https://tlivingston.io/"><img src="https://img.shields.io/badge/Portfolio-tlivingston.io-0d1117?style=for-the-badge&logo=google-chrome&logoColor=58a6ff" alt="Portfolio"/></a>
@@ -14,10 +14,11 @@
 
 ### About Me
 
-Student developer working across the stack — from WebGL graphics and frontend design to Python tooling and systems languages. I like projects that mix craft with curiosity: botanical search engines, librarian-curated bookshelves, and everything in between.
+Artist & programmer with a professional background in **AI** — CS major, founder of [Setun Labs](https://setunlabs.ai), and working toward a career in AI/ML engineering. I build across the stack (Python, C#, JavaScript, WebGL, and more) and care about cognitive freedom, open tools, and technology that keeps people connected. Never doom, always bloom.
 
-- Currently sharpening: **frontend engineering** and **graphics programming**
+- Focus: **AI/ML, agents, and developer tooling**
 - Portfolio: **[tlivingston.io](https://tlivingston.io/)**
+- Founder: **[Setun Labs](https://setunlabs.ai)**
 - Find me on X: **[@jinzurei](https://x.com/jinzurei)**
 
 ---
@@ -26,6 +27,8 @@ Student developer working across the stack — from WebGL graphics and frontend 
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
+  <img src="https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"/>
   <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"/>
