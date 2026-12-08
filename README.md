@@ -82,10 +82,8 @@ Artist & programmer with a professional background in **AI** - CS major, founder
 ### X Highlights
 
 <!-- X-HIGHLIGHTS:START -->
-- **Pinned:** "Dot trying to help us save money without being shut down for saving us money: My Dot is telling me to cancel my GPT subscription right now and switch to local."
-- "Qwen4-35B-A3B just landed as a 35B/3B-active open-weight MoE with a native 1M context, and it is the smartest model under 150B on Artificial Analysis... The future is MoE"
-- "AI can and will be a net good. accelerate forever"
-- "Side project: fact-checking old naturopathy/herbalist books page by page against modern evidence, building an emergency prep reference. These books contain both medicinal value AND literal crimes."
+- Everyone on my timeline is out here begging for a free DGX Spark or a 5090… The only spark I’m asking for is inspiration! Share a project you’re proud of below ✨
+  <br><sub><a href="https://x.com/jinzurei/status/2089431039823450473">View post</a> · 2 likes · 0 reposts · Aug 17, 2026</sub>
 
 More at [@jinzurei](https://x.com/jinzurei/highlights)
 <!-- X-HIGHLIGHTS:END -->
