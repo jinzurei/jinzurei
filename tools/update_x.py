@@ -16,6 +16,7 @@ left untouched.
 import json
 import os
 import re
+import subprocess
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime
@@ -23,8 +24,12 @@ from pathlib import Path
 
 README = Path("README.md")
 HIGHLIGHTS_FILE = Path("highlights.txt")
+MEDIA_DIR = Path("assets/x-media")
 FX_URL = "https://api.fxtwitter.com/status/{}"
 MAX_RECENT = 10
+GIF_WIDTH = 420
+GIF_FPS = 12
+GIF_MAX_SECONDS = 8
 
 
 def fetch(url, timeout=20):
@@ -67,12 +72,66 @@ def squash(text, limit=240):
     return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
 
 
+def gif_for_video(tweet, video):
+    """Convert the post's video to a looping GIF committed in-repo (GitHub
+    strips <video autoplay>, but GIFs autoplay as images). Returns the
+    repo-relative path, or None on failure."""
+    status_id = tweet.get("id") or ""
+    if not status_id:
+        return None
+    out = MEDIA_DIR / f"{status_id}.gif"
+    if out.exists():
+        return str(out)
+    src = video.get("url")
+    if not src:
+        formats = [f for f in (video.get("formats") or []) if f.get("container") == "mp4"]
+        if formats:
+            src = formats[0]["url"]
+    if not src:
+        return None
+    try:
+        MEDIA_DIR.mkdir(parents=True, exist_ok=True)
+        tmp = MEDIA_DIR / f"{status_id}.mp4"
+        tmp.write_bytes(fetch(src, timeout=60))
+        vf = (
+            f"fps={GIF_FPS},scale={GIF_WIDTH}:-1:flags=lanczos,"
+            "split[s0][s1];[s0]palettegen=max_colors=128[p];[s1][p]paletteuse=dither=bayer"
+        )
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp),
+             "-t", str(GIF_MAX_SECONDS), "-vf", vf, str(out)],
+            check=True, timeout=120,
+        )
+        tmp.unlink()
+        return str(out)
+    except Exception as e:
+        print(f"warning: GIF conversion failed for {status_id}: {e}")
+        return None
+
+
+def prune_media(used):
+    if not MEDIA_DIR.exists():
+        return
+    for f in MEDIA_DIR.iterdir():
+        if f.suffix in (".gif", ".mp4") and str(f) not in used:
+            print(f"pruning stale media: {f}")
+            f.unlink()
+
+
+USED_MEDIA = []
+
+
 def media_imgs(tweet, width, max_imgs):
     out = []
     media = tweet.get("media") or {}
     for p in (media.get("photos") or [])[:max_imgs]:
         out.append(f'<a href="{tweet["url"]}"><img src="{p["url"]}" width="{width}"/></a>')
     for v in (media.get("videos") or [])[: max_imgs - len(out)]:
+        gif = gif_for_video(tweet, v)
+        if gif:
+            USED_MEDIA.append(gif)
+            out.append(f'<a href="{tweet["url"]}"><img src="{gif}" width="{width}"/></a>')
+            continue
         thumb = v.get("thumbnail_url")
         if thumb:
             out.append(f'<a href="{tweet["url"]}"><img src="{thumb}" width="{width}"/></a>')
@@ -80,21 +139,26 @@ def media_imgs(tweet, width, max_imgs):
 
 
 def render_highlight(tweet):
-    lines = [f'- {squash(tweet.get("text"))}']
+    lines = [f'> {squash(tweet.get("text"))}']
     imgs = media_imgs(tweet, 420, 2)
     if imgs:
-        lines.append(f'  <br>{" ".join(imgs)}')
+        lines.append("")
+        lines.append(" ".join(imgs))
     stats = f'{tweet.get("likes", 0)} likes · {tweet.get("retweets", 0)} reposts · {fmt_date(tweet.get("created_at", ""))}'
-    lines.append(f'  <br><sub><a href="{tweet["url"]}">View post</a> · {stats}</sub>')
+    lines.append("")
+    lines.append(f'<sub><a href="{tweet["url"]}">View post</a> · {stats}</sub>')
     return "\n".join(lines)
 
 
 def render_recent(tweet):
-    line = f'- {squash(tweet.get("text"), 180)} - [{fmt_date(tweet.get("created_at", ""))}]({tweet["url"]})'
+    lines = [
+        f'**[{fmt_date(tweet.get("created_at", ""))}]({tweet["url"]})** · {squash(tweet.get("text"), 180)}'
+    ]
     imgs = media_imgs(tweet, 300, 1)
     if imgs:
-        line += f'\n  <br>{" ".join(imgs)}'
-    return line
+        lines.append("")
+        lines.append(" ".join(imgs))
+    return "\n".join(lines)
 
 
 def replace_section(readme, tag, body):
@@ -136,18 +200,19 @@ def main():
             if line and not line.startswith("#"):
                 urls.append(line)
     highlight_ids = [sid for sid in (status_id_from(u) for u in urls) if sid]
-    if highlight_ids:
-        blocks = []
-        for sid in highlight_ids:
-            t = fx_status(sid)
-            if t:
-                blocks.append(render_highlight(t))
-        if blocks:
-            body = "\n\n".join(blocks) + '\n\nMore at [@jinzurei](https://x.com/jinzurei/highlights)'
-            readme = replace_section(readme, "X-HIGHLIGHTS", body)
-            print(f"highlights: rendered {len(blocks)} posts")
+    blocks = []
+    for sid in highlight_ids:
+        t = fx_status(sid)
+        if t:
+            blocks.append(render_highlight(t))
+    if blocks:
+        body = "\n\n---\n\n".join(blocks) + '\n\nMore at [@jinzurei](https://x.com/jinzurei/highlights)'
+        readme = replace_section(readme, "X-HIGHLIGHTS", body)
+        print(f"highlights: rendered {len(blocks)} posts")
     else:
-        print("highlights.txt has no post URLs - leaving section as-is")
+        body = '*Add post URLs to `highlights.txt` and they will appear here - in the meantime, see [@jinzurei](https://x.com/jinzurei/highlights) on X.*'
+        readme = replace_section(readme, "X-HIGHLIGHTS", body)
+        print("highlights.txt has no post URLs - wrote placeholder")
 
     # Recent posts from RSS feed, when configured
     feed_url = os.environ.get("X_RECENT_FEED_URL", "").strip()
@@ -163,12 +228,13 @@ def main():
             if t:
                 items.append(render_recent(t))
         if items:
-            body = "\n".join(items) + '\n\nMore at [@jinzurei](https://x.com/jinzurei)'
+            body = "\n\n---\n\n".join(items) + '\n\nMore at [@jinzurei](https://x.com/jinzurei)'
             readme = replace_section(readme, "X-RECENT", body)
             print(f"recent: rendered {len(items)} posts")
     else:
         print("X_RECENT_FEED_URL not set - leaving recent section as-is")
 
+    prune_media(USED_MEDIA)
     README.write_text(readme)
 
 
