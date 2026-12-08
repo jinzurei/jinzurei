@@ -1,8 +1,11 @@
 # Profile README setup
 
-This repo (`jinzurei/jinzurei`) is the GitHub profile README. Everything on it
-is static except the two X (Twitter) sections, which are refreshed hourly by
-GitHub Actions.
+This repo (`jinzurei/jinzurei`) is the GitHub profile README. The two X
+(Twitter) sections are pre-populated with real posts scraped from the public
+timeline, and are refreshed hourly by GitHub Actions once the RSS feeds are
+connected (see below). X's Highlights tab requires login to view
+programmatically, so the highlights section is curated from the pinned post
+and strongest public posts until a feed takes over.
 
 ## One-time setup for the live X feeds
 

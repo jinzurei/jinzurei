@@ -82,13 +82,27 @@ Artist & programmer with a professional background in **AI** - CS major, founder
 ### X Highlights
 
 <!-- X-HIGHLIGHTS:START -->
-*Live feed coming soon - follow [@jinzurei](https://x.com/jinzurei) in the meantime.*
+- **Pinned:** "Dot trying to help us save money without being shut down for saving us money: My Dot is telling me to cancel my GPT subscription right now and switch to local."
+- "Qwen4-35B-A3B just landed as a 35B/3B-active open-weight MoE with a native 1M context, and it is the smartest model under 150B on Artificial Analysis... The future is MoE"
+- "AI can and will be a net good. accelerate forever"
+- "Side project: fact-checking old naturopathy/herbalist books page by page against modern evidence, building an emergency prep reference. These books contain both medicinal value AND literal crimes."
+
+More at [@jinzurei](https://x.com/jinzurei/highlights)
 <!-- X-HIGHLIGHTS:END -->
 
 ### Latest from X
 
 <!-- X-RECENT:START -->
-*Live feed coming soon - follow [@jinzurei](https://x.com/jinzurei) in the meantime.*
+- "This is the craziest community note I've ever seen in all my years"
+- "AI can and will be a net good. accelerate forever"
+- "Damn, this is crazy. Qwen4-35B-A3B just landed as a 35B/3B-active open-weight MoE with a native 1M context... The future is MoE"
+- "Fact-checking old naturopathy/herbalist books page by page against modern evidence, building an emergency prep reference"
+- "Introducing Grok Bot 1.0. AI teammates that work alongside your whole team."
+- "So if we lost communication - phones, internet, power. What would your plan be? How do we connect?"
+- "If you want good communication, use a LoRa like Meshtastic or Meshcore"
+- "MeshCore is amazing"
+
+More at [@jinzurei](https://x.com/jinzurei)
 <!-- X-RECENT:END -->
 
 ---
