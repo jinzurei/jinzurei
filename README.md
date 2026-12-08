@@ -82,7 +82,45 @@ Artist & programmer with a professional background in **AI** - CS major, founder
 ### X Highlights
 
 <!-- X-HIGHLIGHTS:START -->
-*Add post URLs to `highlights.txt` and they will appear here - in the meantime, see [@jinzurei](https://x.com/jinzurei/highlights) on X.*
+> Open source MUST win, or this will be our world map.
+
+<a href="https://x.com/jinzurei/status/2124616065842094313"><img src="https://pbs.twimg.com/media/HXwnDOlaEAAJw3w.jpg?name=orig" width="420"/></a>
+
+<sub><a href="https://x.com/jinzurei/status/2124616065842094313">View post</a> · 14 likes · 1 reposts · Nov 22, 2026</sub>
+
+---
+
+> Honesty in AI evals has been optional for too long. Labs still pick their own benchmarks and bury the results that aren’t viral. A transparent, independently run international standard would kill most scoreboard gaming and make real compar…
+
+<a href="https://x.com/jinzurei/status/2124683623769288943"><img src="https://pbs.twimg.com/media/HXxkfuUbsAAr2Yw.jpg?name=orig" width="420"/></a>
+
+<sub><a href="https://x.com/jinzurei/status/2124683623769288943">View post</a> · 5 likes · 0 reposts · Nov 23, 2026</sub>
+
+---
+
+> Damn, this is crazy. Qwen4-35B-A3B just landed as a 35B/3B-active open-weight MoE with a native 1M context, and it is the smartest model under 150B on Artificial Analysis (Intelligence Index 25). It clears Inkling 2 Mini and other similar-…
+
+<a href="https://x.com/jinzurei/status/2128747673847316988"><img src="https://pbs.twimg.com/media/HYrUpTaaAAA7MT_.jpg?name=orig" width="420"/></a>
+
+<sub><a href="https://x.com/jinzurei/status/2128747673847316988">View post</a> · 4 likes · 0 reposts · Dec 4, 2026</sub>
+
+---
+
+> Your timeline is a reflection of your mindset. Grateful for the circle of mutuals here. Watching you guys share your wins, struggles, and ideas pushes me to level up every single day. Love you all. 🫡
+
+<a href="https://x.com/jinzurei/status/2128289442821775396"><img src="https://pbs.twimg.com/media/HYkz9srXYAASwMv.jpg?name=orig" width="420"/></a> <a href="https://x.com/jinzurei/status/2128289442821775396"><img src="https://pbs.twimg.com/media/HYkz9ssXYAA1Eri.jpg?name=orig" width="420"/></a>
+
+<sub><a href="https://x.com/jinzurei/status/2128289442821775396">View post</a> · 4 likes · 0 reposts · Dec 3, 2026</sub>
+
+---
+
+> All roads lead to anthropomorphized AI anime girls, western man.
+
+<a href="https://x.com/jinzurei/status/2127609445270327478"><img src="assets/x-media/2127609445270327478.gif" width="420"/></a>
+
+<sub><a href="https://x.com/jinzurei/status/2127609445270327478">View post</a> · 3 likes · 1 reposts · Dec 1, 2026</sub>
+
+More at [@jinzurei](https://x.com/jinzurei/highlights)
 <!-- X-HIGHLIGHTS:END -->
 
 ### Latest from X
@@ -103,10 +141,6 @@ Artist & programmer with a professional background in **AI** - CS major, founder
 **[Dec 4, 2026](https://x.com/jinzurei/status/2128882097704362066)** · AI can and will be a net good.
 
 <a href="https://x.com/jinzurei/status/2128882097704362066"><img src="https://pbs.twimg.com/media/HYtOo8XW4AAmlk8.jpg?name=orig" width="300"/></a>
-
----
-
-**[Dec 4, 2026](https://x.com/jinzurei/status/2128747794232160663)** · Original post: https://x.com/alibaba_qwen/status/2128672205282435077?a=KP-Ag8VxbeRtq5PTOVI&s=46
 
 ---
 

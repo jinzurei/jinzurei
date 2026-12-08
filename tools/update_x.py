@@ -189,10 +189,36 @@ def feed_status_ids(feed_url):
     return ids[:MAX_RECENT]
 
 
+def is_bare_link(text):
+    """True for posts that are just a link to another post (quote tweets
+    posted as a bare 'Original post: <url>' style link)."""
+    t = re.sub(r"https?://\S+", "", text or "")
+    t = t.replace("Original post:", "").strip()
+    return not t
+
+
 def main():
     readme = README.read_text()
 
-    # Highlights from highlights.txt
+    # Resolve the live timeline feed once; used by both sections.
+    feed_url = os.environ.get("X_RECENT_FEED_URL", "").strip()
+    feed_tweets = []
+    if feed_url:
+        try:
+            ids = feed_status_ids(feed_url)
+        except Exception as e:
+            print(f"warning: could not read feed: {e}")
+            ids = []
+        for sid in ids:
+            t = fx_status(sid)
+            if t and not is_bare_link(t.get("text")):
+                feed_tweets.append(t)
+        print(f"feed: {len(feed_tweets)} own posts resolved")
+    else:
+        print("X_RECENT_FEED_URL not set")
+
+    # Highlights: explicit URLs in highlights.txt win; otherwise the
+    # top 5 own posts by likes from the feed (auto-updating).
     urls = []
     if HIGHLIGHTS_FILE.exists():
         for line in HIGHLIGHTS_FILE.read_text().splitlines():
@@ -201,38 +227,27 @@ def main():
                 urls.append(line)
     highlight_ids = [sid for sid in (status_id_from(u) for u in urls) if sid]
     blocks = []
-    for sid in highlight_ids:
-        t = fx_status(sid)
-        if t:
-            blocks.append(render_highlight(t))
+    if highlight_ids:
+        for sid in highlight_ids:
+            t = fx_status(sid)
+            if t and not is_bare_link(t.get("text")):
+                blocks.append(render_highlight(t))
+    elif feed_tweets:
+        top = sorted(feed_tweets, key=lambda t: t.get("likes") or 0, reverse=True)[:5]
+        blocks = [render_highlight(t) for t in top]
     if blocks:
         body = "\n\n---\n\n".join(blocks) + '\n\nMore at [@jinzurei](https://x.com/jinzurei/highlights)'
         readme = replace_section(readme, "X-HIGHLIGHTS", body)
         print(f"highlights: rendered {len(blocks)} posts")
     else:
-        body = '*Add post URLs to `highlights.txt` and they will appear here - in the meantime, see [@jinzurei](https://x.com/jinzurei/highlights) on X.*'
-        readme = replace_section(readme, "X-HIGHLIGHTS", body)
-        print("highlights.txt has no post URLs - wrote placeholder")
+        print("highlights: no posts available - leaving section as-is")
 
-    # Recent posts from RSS feed, when configured
-    feed_url = os.environ.get("X_RECENT_FEED_URL", "").strip()
-    if feed_url:
-        try:
-            ids = feed_status_ids(feed_url)
-        except Exception as e:
-            print(f"warning: could not read feed: {e}")
-            ids = []
-        items = []
-        for sid in ids:
-            t = fx_status(sid)
-            if t:
-                items.append(render_recent(t))
-        if items:
-            body = "\n\n---\n\n".join(items) + '\n\nMore at [@jinzurei](https://x.com/jinzurei)'
-            readme = replace_section(readme, "X-RECENT", body)
-            print(f"recent: rendered {len(items)} posts")
-    else:
-        print("X_RECENT_FEED_URL not set - leaving recent section as-is")
+    # Recent posts: newest first from the feed.
+    if feed_tweets:
+        items = [render_recent(t) for t in feed_tweets[:MAX_RECENT]]
+        body = "\n\n---\n\n".join(items) + '\n\nMore at [@jinzurei](https://x.com/jinzurei)'
+        readme = replace_section(readme, "X-RECENT", body)
+        print(f"recent: rendered {len(items)} posts")
 
     prune_media(USED_MEDIA)
     README.write_text(readme)
