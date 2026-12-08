@@ -9,11 +9,25 @@ API (no X API key needed).
 ## X Highlights (curated, works now)
 
 X's Highlights tab requires login to read programmatically, so the source
-of truth is `highlights.txt` in this repo: one post URL per line. Edit it
-(anything you add is rendered with full media on the next hourly run, or
-immediately via Actions > Update X sections > Run workflow).
+of truth is `highlights.txt` in this repo: one post URL per line, in
+display order. Lines starting with `## ` create a project group heading so
+related posts render together. Each post renders as a bordered card
+(avatar header, text, media, stats). Videos are converted to looping GIFs
+in `assets/x-media/` so they autoplay (GitHub strips `<video autoplay>`);
+GIFs for posts removed from the list are pruned automatically.
 
-## Latest from X (automatic, already configured)
+If `highlights.txt` has no URLs, the section falls back to the top 5 own
+posts by likes from the timeline feed.
+
+## Latest from X (removed from the profile, infrastructure kept)
+
+The owner removed this section from README.md. The plumbing remains: the
+feed variable below is still set, and re-adding a section with
+`<!-- X-RECENT:START -->` / `<!-- X-RECENT:END -->` markers re-enables
+hourly rendering of the 10 newest own posts automatically.
+
+Feed (generated at <https://keep.md/tools/twitter-rss-feed>, no account
+needed):
 
 The recent-posts section reads an RSS feed of the timeline generated with
 <https://keep.md/tools/twitter-rss-feed> (no account needed):

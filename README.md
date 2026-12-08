@@ -82,98 +82,62 @@ Artist & programmer with a professional background in **AI** - CS major, founder
 ### X Highlights
 
 <!-- X-HIGHLIGHTS:START -->
-> Open source MUST win, or this will be our world map.
+#### Hand Tracking
 
-<a href="https://x.com/jinzurei/status/2124616065842094313"><img src="https://pbs.twimg.com/media/HXwnDOlaEAAJw3w.jpg?name=orig" width="420"/></a>
+| [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="30"/>](https://x.com/jinzurei/status/2090312163558862884) **[Jin](https://x.com/jinzurei/status/2090312163558862884)** · [@jinzurei](https://x.com/jinzurei) · [Aug 20, 2026](https://x.com/jinzurei/status/2090312163558862884) |
+| --- |
+| The future is now old man @XBOX |
+| <a href="https://x.com/jinzurei/status/2090312163558862884"><img src="https://pbs.twimg.com/media/HQJHyRfbAAIfY8F.jpg?name=orig" width="420"/></a><br><a href="https://x.com/jinzurei/status/2090312163558862884"><img src="assets/x-media/2090312163558862884.gif" width="420"/></a> |
+| <sub>[View post](https://x.com/jinzurei/status/2090312163558862884) · 9 likes · 0 reposts</sub> |
 
-<sub><a href="https://x.com/jinzurei/status/2124616065842094313">View post</a> · 14 likes · 1 reposts · Nov 22, 2026</sub>
+| [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="30"/>](https://x.com/jinzurei/status/2090151704075633057) **[Jin](https://x.com/jinzurei/status/2090151704075633057)** · [@jinzurei](https://x.com/jinzurei) · [Aug 19, 2026](https://x.com/jinzurei/status/2090151704075633057) |
+| --- |
+| 2010 called. It wants its motion sensor back… so it can doomscroll in 2026. |
+| <a href="https://x.com/jinzurei/status/2090151704075633057"><img src="assets/x-media/2090151704075633057.gif" width="420"/></a> |
+| <sub>[View post](https://x.com/jinzurei/status/2090151704075633057) · 8 likes · 1 reposts</sub> |
 
----
+| [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="30"/>](https://x.com/jinzurei/status/2127609445270327478) **[Jin](https://x.com/jinzurei/status/2127609445270327478)** · [@jinzurei](https://x.com/jinzurei) · [Dec 1, 2026](https://x.com/jinzurei/status/2127609445270327478) |
+| --- |
+| All roads lead to anthropomorphized AI anime girls, western man. |
+| <a href="https://x.com/jinzurei/status/2127609445270327478"><img src="assets/x-media/2127609445270327478.gif" width="420"/></a> |
+| <sub>[View post](https://x.com/jinzurei/status/2127609445270327478) · 3 likes · 1 reposts</sub> |
 
-> Honesty in AI evals has been optional for too long. Labs still pick their own benchmarks and bury the results that aren’t viral. A transparent, independently run international standard would kill most scoreboard gaming and make real compar…
+#### Deadlands
 
-<a href="https://x.com/jinzurei/status/2124683623769288943"><img src="https://pbs.twimg.com/media/HXxkfuUbsAAr2Yw.jpg?name=orig" width="420"/></a>
+| [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="30"/>](https://x.com/jinzurei/status/2088322617925370160) **[Jin](https://x.com/jinzurei/status/2088322617925370160)** · [@jinzurei](https://x.com/jinzurei) · [Aug 14, 2026](https://x.com/jinzurei/status/2088322617925370160) |
+| --- |
+| I spent years mapping every culture’s answer to the same question: where does consciousness go after death? It’s still unfinished. So far: • 1,374 afterlife traditions • 3,189 distinct realms • 12,000+ connections Biggest public afterlife encyclopedia? ~400 entries. Largest religion database? ~397. Biggest Pacific beliefs set? 116 cultures. This is already 3–10× larger and sti… |
+| <a href="https://x.com/jinzurei/status/2088322617925370160"><img src="https://pbs.twimg.com/media/HPsxTWvbcAAqCIc.jpg?name=orig" width="420"/></a><br><a href="https://x.com/jinzurei/status/2088322617925370160"><img src="assets/x-media/2088322617925370160.gif" width="420"/></a> |
+| <sub>[View post](https://x.com/jinzurei/status/2088322617925370160) · 3 likes · 0 reposts</sub> |
 
-<sub><a href="https://x.com/jinzurei/status/2124683623769288943">View post</a> · 5 likes · 0 reposts · Nov 23, 2026</sub>
+| [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="30"/>](https://x.com/jinzurei/status/2087982150461390888) **[Jin](https://x.com/jinzurei/status/2087982150461390888)** · [@jinzurei](https://x.com/jinzurei) · [Aug 13, 2026](https://x.com/jinzurei/status/2087982150461390888) |
+| --- |
+| I've been quietly building a context graph for my phenomenology + history research. 10k+ nodes, rendered as a 3D genealogical bowl you can orbit and a 15,000-year timeline where parallels between traditions are directional arrows. my favorite part: undated data gets quarantined instead of plotted, and unattested links never get drawn. the geometry refuses to lie. I think graph… |
+| <a href="https://x.com/jinzurei/status/2087982150461390888"><img src="assets/x-media/2087982150461390888.gif" width="420"/></a> |
+| <sub>[View post](https://x.com/jinzurei/status/2087982150461390888) · 2 likes · 0 reposts</sub> |
 
----
+#### More
 
-> Damn, this is crazy. Qwen4-35B-A3B just landed as a 35B/3B-active open-weight MoE with a native 1M context, and it is the smartest model under 150B on Artificial Analysis (Intelligence Index 25). It clears Inkling 2 Mini and other similar-…
+| [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="30"/>](https://x.com/jinzurei/status/2083322529058582761) **[Jin](https://x.com/jinzurei/status/2083322529058582761)** · [@jinzurei](https://x.com/jinzurei) · [Jul 31, 2026](https://x.com/jinzurei/status/2083322529058582761) |
+| --- |
+| You don't need to learn Linux anymore. You just talk to it. I turned a NieR:Automata Hyprland rice into a complete operating shell. Underneath it's Arch. Every terminal, every config file, the complete Linux experience when you want your hands on the machine. On top of it lives SAGE, an AI secretary built into the compositor itself: if you're not technical, you tell it what yo… |
+| <a href="https://x.com/jinzurei/status/2083322529058582761"><img src="assets/x-media/2083322529058582761.gif" width="420"/></a> |
+| <sub>[View post](https://x.com/jinzurei/status/2083322529058582761) · 7 likes · 0 reposts</sub> |
 
-<a href="https://x.com/jinzurei/status/2128747673847316988"><img src="https://pbs.twimg.com/media/HYrUpTaaAAA7MT_.jpg?name=orig" width="420"/></a>
+| [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="30"/>](https://x.com/jinzurei/status/2122905235794567571) **[Jin](https://x.com/jinzurei/status/2122905235794567571)** · [@jinzurei](https://x.com/jinzurei) · [Nov 18, 2026](https://x.com/jinzurei/status/2122905235794567571) |
+| --- |
+| No, that cards beautiful and this is actually the perfect example of the industry solving the right problem for the wrong customer. That card is CXL: a datacenter standard for pooling memory across servers. It'll cost enterprise money, need enterprise firmware support, and do nothing for the PC on your desk. Meanwhile, the exact machine people call useless for AI is the machin… |
+| <a href="https://x.com/jinzurei/status/2122905235794567571"><img src="https://pbs.twimg.com/media/HXYTDs7aAAAx-AP.jpg?name=orig" width="420"/></a><br><a href="https://x.com/jinzurei/status/2122905235794567571"><img src="https://pbs.twimg.com/media/HXYTDs8bUAAWAIK.jpg?name=orig" width="420"/></a> |
+| <sub>[View post](https://x.com/jinzurei/status/2122905235794567571) · 14 likes · 0 reposts</sub> |
 
-<sub><a href="https://x.com/jinzurei/status/2128747673847316988">View post</a> · 4 likes · 0 reposts · Dec 4, 2026</sub>
-
----
-
-> Your timeline is a reflection of your mindset. Grateful for the circle of mutuals here. Watching you guys share your wins, struggles, and ideas pushes me to level up every single day. Love you all. 🫡
-
-<a href="https://x.com/jinzurei/status/2128289442821775396"><img src="https://pbs.twimg.com/media/HYkz9srXYAASwMv.jpg?name=orig" width="420"/></a> <a href="https://x.com/jinzurei/status/2128289442821775396"><img src="https://pbs.twimg.com/media/HYkz9ssXYAA1Eri.jpg?name=orig" width="420"/></a>
-
-<sub><a href="https://x.com/jinzurei/status/2128289442821775396">View post</a> · 4 likes · 0 reposts · Dec 3, 2026</sub>
-
----
-
-> All roads lead to anthropomorphized AI anime girls, western man.
-
-<a href="https://x.com/jinzurei/status/2127609445270327478"><img src="assets/x-media/2127609445270327478.gif" width="420"/></a>
-
-<sub><a href="https://x.com/jinzurei/status/2127609445270327478">View post</a> · 3 likes · 1 reposts · Dec 1, 2026</sub>
+| [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="30"/>](https://x.com/jinzurei/status/2122152738218016811) **[Jin](https://x.com/jinzurei/status/2122152738218016811)** · [@jinzurei](https://x.com/jinzurei) · [Nov 16, 2026](https://x.com/jinzurei/status/2122152738218016811) |
+| --- |
+| MeshCore is amazing |
+| <a href="https://x.com/jinzurei/status/2122152738218016811"><img src="https://pbs.twimg.com/media/HXNmqiVacAACUd7.jpg?name=orig" width="420"/></a><br><a href="https://x.com/jinzurei/status/2122152738218016811"><img src="https://pbs.twimg.com/media/HXNmqiRbUAARQan.jpg?name=orig" width="420"/></a> |
+| <sub>[View post](https://x.com/jinzurei/status/2122152738218016811) · 3 likes · 0 reposts</sub> |
 
 More at [@jinzurei](https://x.com/jinzurei/highlights)
 <!-- X-HIGHLIGHTS:END -->
-
-### Latest from X
-
-<!-- X-RECENT:START -->
-**[Dec 7, 2026](https://x.com/jinzurei/status/2130035081465213424)** · Dot trying to help us save money without being shut down for saving us money:
-
-<a href="https://x.com/jinzurei/status/2130035081465213424"><img src="https://pbs.twimg.com/media/HY9nnhCakAAjnkb.jpg?name=orig" width="300"/></a>
-
----
-
-**[Dec 5, 2026](https://x.com/jinzurei/status/2129250576680751134)** · This is the craziest community note I’ve ever seen in all my years
-
-<a href="https://x.com/jinzurei/status/2129250576680751134"><img src="https://pbs.twimg.com/media/HYyeHRya4AAOqSI.jpg?name=orig" width="300"/></a>
-
----
-
-**[Dec 4, 2026](https://x.com/jinzurei/status/2128882097704362066)** · AI can and will be a net good.
-
-<a href="https://x.com/jinzurei/status/2128882097704362066"><img src="https://pbs.twimg.com/media/HYtOo8XW4AAmlk8.jpg?name=orig" width="300"/></a>
-
----
-
-**[Dec 4, 2026](https://x.com/jinzurei/status/2128747673847316988)** · Damn, this is crazy. Qwen4-35B-A3B just landed as a 35B/3B-active open-weight MoE with a native 1M context, and it is the smartest model under 150B on Artificial Analysis (Intelli…
-
-<a href="https://x.com/jinzurei/status/2128747673847316988"><img src="https://pbs.twimg.com/media/HYrUpTaaAAA7MT_.jpg?name=orig" width="300"/></a>
-
----
-
-**[Dec 3, 2026](https://x.com/jinzurei/status/2128289442821775396)** · Your timeline is a reflection of your mindset. Grateful for the circle of mutuals here. Watching you guys share your wins, struggles, and ideas pushes me to level up every single…
-
-<a href="https://x.com/jinzurei/status/2128289442821775396"><img src="https://pbs.twimg.com/media/HYkz9srXYAASwMv.jpg?name=orig" width="300"/></a>
-
----
-
-**[Dec 1, 2026](https://x.com/jinzurei/status/2127609445270327478)** · All roads lead to anthropomorphized AI anime girls, western man.
-
-<a href="https://x.com/jinzurei/status/2127609445270327478"><img src="assets/x-media/2127609445270327478.gif" width="300"/></a>
-
----
-
-**[Nov 23, 2026](https://x.com/jinzurei/status/2124683623769288943)** · Honesty in AI evals has been optional for too long. Labs still pick their own benchmarks and bury the results that aren’t viral. A transparent, independently run international sta…
-
-<a href="https://x.com/jinzurei/status/2124683623769288943"><img src="https://pbs.twimg.com/media/HXxkfuUbsAAr2Yw.jpg?name=orig" width="300"/></a>
-
----
-
-**[Nov 22, 2026](https://x.com/jinzurei/status/2124616065842094313)** · Open source MUST win, or this will be our world map.
-
-<a href="https://x.com/jinzurei/status/2124616065842094313"><img src="https://pbs.twimg.com/media/HXwnDOlaEAAJw3w.jpg?name=orig" width="300"/></a>
-
-More at [@jinzurei](https://x.com/jinzurei)
-<!-- X-RECENT:END -->
 
 ---
 

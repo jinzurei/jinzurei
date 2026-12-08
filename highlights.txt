@@ -1,6 +1,19 @@
-# X Highlights - one post URL per line.
-# Rendered (with images/video thumbnails, likes, and dates) into the
-# "X Highlights" section of README.md by tools/update_x.py via the
-# hourly GitHub Actions workflow. Edit this list to change the section.
-# Example:
-# https://x.com/jinzurei/status/1234567890123456789
+# X Highlights - one post URL per line, in display order.
+# Lines starting with "## " create a project group heading, and the posts
+# under it render together. Rendered (with images, autoplaying GIFs for
+# videos, likes, and dates) into the "X Highlights" section of README.md
+# by tools/update_x.py via the hourly GitHub Actions workflow.
+
+## Hand Tracking
+https://x.com/jinzurei/status/2090312163558862884
+https://x.com/jinzurei/status/2090151704075633057
+https://x.com/jinzurei/status/2127609445270327478
+
+## Deadlands
+https://x.com/jinzurei/status/2088322617925370160
+https://x.com/jinzurei/status/2087982150461390888
+
+## More
+https://x.com/jinzurei/status/2083322529058582761
+https://x.com/jinzurei/status/2122905235794567571
+https://x.com/jinzurei/status/2122152738218016811

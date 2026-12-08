@@ -27,9 +27,9 @@ HIGHLIGHTS_FILE = Path("highlights.txt")
 MEDIA_DIR = Path("assets/x-media")
 FX_URL = "https://api.fxtwitter.com/status/{}"
 MAX_RECENT = 10
-GIF_WIDTH = 420
-GIF_FPS = 12
-GIF_MAX_SECONDS = 8
+GIF_WIDTH = 400
+GIF_FPS = 10
+GIF_MAX_SECONDS = 6
 
 
 def fetch(url, timeout=20):
@@ -95,7 +95,7 @@ def gif_for_video(tweet, video):
         tmp.write_bytes(fetch(src, timeout=60))
         vf = (
             f"fps={GIF_FPS},scale={GIF_WIDTH}:-1:flags=lanczos,"
-            "split[s0][s1];[s0]palettegen=max_colors=128[p];[s1][p]paletteuse=dither=bayer"
+            "split[s0][s1];[s0]palettegen=max_colors=96[p];[s1][p]paletteuse=dither=bayer"
         )
         subprocess.run(
             ["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp),
@@ -139,15 +139,27 @@ def media_imgs(tweet, width, max_imgs):
 
 
 def render_highlight(tweet):
-    lines = [f'> {squash(tweet.get("text"))}']
+    """Render a post as a bordered 'window box' (a single-column table -
+    GitHub draws the box, the header row acts as the window title bar)."""
+    author = tweet.get("author") or {}
+    url = tweet["url"]
+    name = author.get("name") or "Jin"
+    handle = author.get("screen_name") or "jinzurei"
+    avatar = author.get("avatar_url")
+    date = fmt_date(tweet.get("created_at", ""))
+    text = squash(tweet.get("text"), 380).replace("|", "\\|")
+
+    who = f'**[{name}]({url})** · [@{handle}](https://x.com/{handle}) · [{date}]({url})'
+    if avatar:
+        who = f'[<img src="{avatar}" width="30"/>]({url}) ' + who
+
+    rows = [f"| {who} |", "| --- |", f"| {text} |"]
     imgs = media_imgs(tweet, 420, 2)
     if imgs:
-        lines.append("")
-        lines.append(" ".join(imgs))
-    stats = f'{tweet.get("likes", 0)} likes · {tweet.get("retweets", 0)} reposts · {fmt_date(tweet.get("created_at", ""))}'
-    lines.append("")
-    lines.append(f'<sub><a href="{tweet["url"]}">View post</a> · {stats}</sub>')
-    return "\n".join(lines)
+        rows.append(f"| {'<br>'.join(imgs)} |")
+    stats = f'{tweet.get("likes", 0)} likes · {tweet.get("retweets", 0)} reposts'
+    rows.append(f"| <sub>[View post]({url}) · {stats}</sub> |")
+    return "\n".join(rows)
 
 
 def render_recent(tweet):
@@ -197,13 +209,33 @@ def is_bare_link(text):
     return not t
 
 
+def read_highlight_groups():
+    """Parse highlights.txt into [(group_name, [urls]), ...]. Lines like
+    '## Name' start a named project group; other comments are ignored."""
+    groups = [(None, [])]
+    if not HIGHLIGHTS_FILE.exists():
+        return groups
+    for line in HIGHLIGHTS_FILE.read_text().splitlines():
+        line = line.strip()
+        if line.startswith("## "):
+            groups.append((line[3:].strip(), []))
+        elif line and not line.startswith("#"):
+            groups[-1][1].append(line)
+    return [g for g in groups if g[1]]
+
+
 def main():
     readme = README.read_text()
 
-    # Resolve the live timeline feed once; used by both sections.
+    groups = read_highlight_groups()
+    highlight_ids = [sid for _, urls in groups for sid in (status_id_from(u) for u in urls) if sid]
+
+    # Only pull the live feed when something needs it: the recent section
+    # exists in the README, or highlights has no explicit URLs.
+    need_feed = "<!-- X-RECENT:START -->" in readme or not highlight_ids
     feed_url = os.environ.get("X_RECENT_FEED_URL", "").strip()
     feed_tweets = []
-    if feed_url:
+    if need_feed and feed_url:
         try:
             ids = feed_status_ids(feed_url)
         except Exception as e:
@@ -214,39 +246,41 @@ def main():
             if t and not is_bare_link(t.get("text")):
                 feed_tweets.append(t)
         print(f"feed: {len(feed_tweets)} own posts resolved")
-    else:
-        print("X_RECENT_FEED_URL not set")
 
-    # Highlights: explicit URLs in highlights.txt win; otherwise the
+    # Highlights: explicit groups from highlights.txt win; otherwise the
     # top 5 own posts by likes from the feed (auto-updating).
-    urls = []
-    if HIGHLIGHTS_FILE.exists():
-        for line in HIGHLIGHTS_FILE.read_text().splitlines():
-            line = line.strip()
-            if line and not line.startswith("#"):
-                urls.append(line)
-    highlight_ids = [sid for sid in (status_id_from(u) for u in urls) if sid]
-    blocks = []
     if highlight_ids:
-        for sid in highlight_ids:
-            t = fx_status(sid)
-            if t and not is_bare_link(t.get("text")):
-                blocks.append(render_highlight(t))
+        parts = []
+        for name, urls in groups:
+            blocks = []
+            for u in urls:
+                sid = status_id_from(u)
+                if not sid:
+                    continue
+                t = fx_status(sid)
+                if t and not is_bare_link(t.get("text")):
+                    blocks.append(render_highlight(t))
+            if blocks:
+                group_md = "\n\n".join(blocks)
+                if name:
+                    group_md = f"#### {name}\n\n{group_md}"
+                parts.append(group_md)
+        body = "\n\n".join(parts) if parts else ""
     elif feed_tweets:
         top = sorted(feed_tweets, key=lambda t: t.get("likes") or 0, reverse=True)[:5]
-        blocks = [render_highlight(t) for t in top]
-    if blocks:
-        body = "\n\n---\n\n".join(blocks) + '\n\nMore at [@jinzurei](https://x.com/jinzurei/highlights)'
-        readme = replace_section(readme, "X-HIGHLIGHTS", body)
-        print(f"highlights: rendered {len(blocks)} posts")
+        body = "\n\n".join(render_highlight(t) for t in top)
     else:
-        print("highlights: no posts available - leaving section as-is")
+        body = ""
+    if body:
+        body += '\n\nMore at [@jinzurei](https://x.com/jinzurei/highlights)'
+        readme = replace_section(readme, "X-HIGHLIGHTS", body)
+        print("highlights: rendered")
 
-    # Recent posts: newest first from the feed.
-    if feed_tweets:
+    # Recent posts: newest first from the feed (only if the section exists).
+    if feed_tweets and "<!-- X-RECENT:START -->" in readme:
         items = [render_recent(t) for t in feed_tweets[:MAX_RECENT]]
-        body = "\n\n---\n\n".join(items) + '\n\nMore at [@jinzurei](https://x.com/jinzurei)'
-        readme = replace_section(readme, "X-RECENT", body)
+        recent_body = "\n\n---\n\n".join(items) + '\n\nMore at [@jinzurei](https://x.com/jinzurei)'
+        readme = replace_section(readme, "X-RECENT", recent_body)
         print(f"recent: rendered {len(items)} posts")
 
     prune_media(USED_MEDIA)
