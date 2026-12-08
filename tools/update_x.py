@@ -30,6 +30,9 @@ MAX_RECENT = 10
 GIF_WIDTH = 400
 GIF_FPS = 10
 GIF_MAX_SECONDS = 6
+CARD_MEDIA_WIDTH = 360
+CARD_TEXT_LIMIT = 220
+SLIDESHOW_SECONDS = 2.5
 
 
 def fetch(url, timeout=20):
@@ -121,10 +124,60 @@ def prune_media(used):
 USED_MEDIA = []
 
 
+def slideshow_gif(tweet, photos):
+    """Combine a multi-photo post into one auto-cycling slideshow GIF
+    (GitHub markdown cannot do click-through carousels - no JS/CSS).
+    Frames are letterboxed onto the theme background."""
+    status_id = tweet.get("id") or ""
+    if not status_id:
+        return None
+    out = MEDIA_DIR / f"{status_id}_photos.gif"
+    if out.exists():
+        return str(out)
+    tmp_imgs = []
+    try:
+        MEDIA_DIR.mkdir(parents=True, exist_ok=True)
+        inputs, filters, labels = [], [], []
+        for i, p in enumerate(photos[:4]):
+            img = MEDIA_DIR / f"{status_id}_{i}.jpg"
+            img.write_bytes(fetch(p["url"], timeout=60))
+            tmp_imgs.append(img)
+            inputs += ["-loop", "1", "-t", str(SLIDESHOW_SECONDS), "-i", str(img)]
+            filters.append(
+                f"[{i}:v]scale=400:400:force_original_aspect_ratio=decrease,"
+                f"pad=400:400:(ow-iw)/2:(oh-ih)/2:color=0x0D1117,setsar=1,fps={GIF_FPS}[v{i}]"
+            )
+            labels.append(f"[v{i}]")
+        n = len(labels)
+        fc = (
+            ";".join(filters)
+            + f";{''.join(labels)}concat=n={n}:v=1:a=0,"
+            "split[s0][s1];[s0]palettegen=max_colors=96[p];[s1][p]paletteuse=dither=bayer"
+        )
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", fc, str(out)],
+            check=True, timeout=180,
+        )
+        return str(out)
+    except Exception as e:
+        print(f"warning: slideshow conversion failed for {status_id}: {e}")
+        return None
+    finally:
+        for img in tmp_imgs:
+            img.unlink(missing_ok=True)
+
+
 def media_imgs(tweet, width, max_imgs):
     out = []
     media = tweet.get("media") or {}
-    for p in (media.get("photos") or [])[:max_imgs]:
+    photos = media.get("photos") or []
+    videos = media.get("videos") or []
+    if len(photos) >= 2 and not videos:
+        gif = slideshow_gif(tweet, photos)
+        if gif:
+            USED_MEDIA.append(gif)
+            return [f'<a href="{tweet["url"]}"><img src="{gif}" width="{width}"/></a>']
+    for p in photos[:max_imgs]:
         out.append(f'<a href="{tweet["url"]}"><img src="{p["url"]}" width="{width}"/></a>')
     for v in (media.get("videos") or [])[: max_imgs - len(out)]:
         gif = gif_for_video(tweet, v)
@@ -138,28 +191,39 @@ def media_imgs(tweet, width, max_imgs):
     return out
 
 
-def render_highlight(tweet):
-    """Render a post as a bordered 'window box' (a single-column table -
-    GitHub draws the box, the header row acts as the window title bar)."""
+def card_parts(tweet):
+    """The four rows of one post card: title bar, text, media, stats."""
     author = tweet.get("author") or {}
     url = tweet["url"]
     name = author.get("name") or "Jin"
-    handle = author.get("screen_name") or "jinzurei"
     avatar = author.get("avatar_url")
     date = fmt_date(tweet.get("created_at", ""))
-    text = squash(tweet.get("text"), 380).replace("|", "\\|")
-
-    who = f'**[{name}]({url})** · [@{handle}](https://x.com/{handle}) · [{date}]({url})'
+    header = f'**[{name}]({url})** · [{date}]({url})'
     if avatar:
-        who = f'[<img src="{avatar}" width="30"/>]({url}) ' + who
+        header = f'[<img src="{avatar}" width="26"/>]({url}) ' + header
+    text = squash(tweet.get("text"), CARD_TEXT_LIMIT).replace("|", "\\|")
+    media = "<br>".join(media_imgs(tweet, CARD_MEDIA_WIDTH, 2))
+    stats = (
+        f'<sub>[View post]({url}) · {tweet.get("likes", 0)} likes'
+        f' · {tweet.get("retweets", 0)} reposts</sub>'
+    )
+    return header, text, media, stats
 
-    rows = [f"| {who} |", "| --- |", f"| {text} |"]
-    imgs = media_imgs(tweet, 420, 2)
-    if imgs:
-        rows.append(f"| {'<br>'.join(imgs)} |")
-    stats = f'{tweet.get("likes", 0)} likes · {tweet.get("retweets", 0)} reposts'
-    rows.append(f"| <sub>[View post]({url}) · {stats}</sub> |")
-    return "\n".join(rows)
+
+def render_card_table(tweets):
+    """Render 1-2 posts as a table: the shaded header row is each card's
+    window title bar; rows below are text / media / stats, one column
+    per post, so two posts sit side by side."""
+    cols = [card_parts(t) for t in tweets]
+
+    def row(i):
+        return "| " + " | ".join(c[i] for c in cols) + " |"
+
+    lines = [row(0), "| --- " * len(cols) + "|", row(1)]
+    if any(c[2].strip() for c in cols):
+        lines.append(row(2))
+    lines.append(row(3))
+    return "\n".join(lines)
 
 
 def render_recent(tweet):
@@ -252,23 +316,29 @@ def main():
     if highlight_ids:
         parts = []
         for name, urls in groups:
-            blocks = []
+            tweets = []
             for u in urls:
                 sid = status_id_from(u)
                 if not sid:
                     continue
                 t = fx_status(sid)
                 if t and not is_bare_link(t.get("text")):
-                    blocks.append(render_highlight(t))
-            if blocks:
-                group_md = "\n\n".join(blocks)
+                    tweets.append(t)
+            if tweets:
+                tables = [
+                    render_card_table(tweets[i : i + 2])
+                    for i in range(0, len(tweets), 2)
+                ]
+                group_md = "\n\n".join(tables)
                 if name:
                     group_md = f"#### {name}\n\n{group_md}"
                 parts.append(group_md)
         body = "\n\n".join(parts) if parts else ""
     elif feed_tweets:
         top = sorted(feed_tweets, key=lambda t: t.get("likes") or 0, reverse=True)[:5]
-        body = "\n\n".join(render_highlight(t) for t in top)
+        body = "\n\n".join(
+            render_card_table(top[i : i + 2]) for i in range(0, len(top), 2)
+        )
     else:
         body = ""
     if body:
