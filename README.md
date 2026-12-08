@@ -82,8 +82,21 @@ Artist & programmer with a professional background in **AI** - CS major, founder
 ### X Highlights
 
 <!-- X-HIGHLIGHTS:START -->
-- Everyone on my timeline is out here begging for a free DGX Spark or a 5090… The only spark I’m asking for is inspiration! Share a project you’re proud of below ✨
-  <br><sub><a href="https://x.com/jinzurei/status/2089431039823450473">View post</a> · 2 likes · 0 reposts · Aug 17, 2026</sub>
+- Dot trying to help us save money without being shut down for saving us money:
+  <br><a href="https://x.com/jinzurei/status/2130035081465213424"><img src="https://pbs.twimg.com/media/HY9nnhCakAAjnkb.jpg?name=orig" width="420"/></a>
+  <br><sub><a href="https://x.com/jinzurei/status/2130035081465213424">View post</a> · 2 likes · 0 reposts · Dec 7, 2026</sub>
+
+- Open source MUST win, or this will be our world map.
+  <br><a href="https://x.com/jinzurei/status/2124616065842094313"><img src="https://pbs.twimg.com/media/HXwnDOlaEAAJw3w.jpg?name=orig" width="420"/></a>
+  <br><sub><a href="https://x.com/jinzurei/status/2124616065842094313">View post</a> · 14 likes · 1 reposts · Nov 22, 2026</sub>
+
+- AI can and will be a net good.
+  <br><a href="https://x.com/jinzurei/status/2128882097704362066"><img src="https://pbs.twimg.com/media/HYtOo8XW4AAmlk8.jpg?name=orig" width="420"/></a> <a href="https://x.com/jinzurei/status/2128882097704362066"><img src="https://pbs.twimg.com/media/HYtOzGDXUAEZRtW.jpg?name=orig" width="420"/></a>
+  <br><sub><a href="https://x.com/jinzurei/status/2128882097704362066">View post</a> · 1 likes · 0 reposts · Dec 4, 2026</sub>
+
+- Damn, this is crazy. Qwen4-35B-A3B just landed as a 35B/3B-active open-weight MoE with a native 1M context, and it is the smartest model under 150B on Artificial Analysis (Intelligence Index 25). It clears Inkling 2 Mini and other similar-…
+  <br><a href="https://x.com/jinzurei/status/2128747673847316988"><img src="https://pbs.twimg.com/media/HYrUpTaaAAA7MT_.jpg?name=orig" width="420"/></a>
+  <br><sub><a href="https://x.com/jinzurei/status/2128747673847316988">View post</a> · 4 likes · 0 reposts · Dec 4, 2026</sub>
 
 More at [@jinzurei](https://x.com/jinzurei/highlights)
 <!-- X-HIGHLIGHTS:END -->
@@ -91,14 +104,23 @@ More at [@jinzurei](https://x.com/jinzurei/highlights)
 ### Latest from X
 
 <!-- X-RECENT:START -->
-- "This is the craziest community note I've ever seen in all my years"
-- "AI can and will be a net good. accelerate forever"
-- "Damn, this is crazy. Qwen4-35B-A3B just landed as a 35B/3B-active open-weight MoE with a native 1M context... The future is MoE"
-- "Fact-checking old naturopathy/herbalist books page by page against modern evidence, building an emergency prep reference"
-- "Introducing Grok Bot 1.0. AI teammates that work alongside your whole team."
-- "So if we lost communication - phones, internet, power. What would your plan be? How do we connect?"
-- "If you want good communication, use a LoRa like Meshtastic or Meshcore"
-- "MeshCore is amazing"
+- Dot trying to help us save money without being shut down for saving us money: - [Dec 7, 2026](https://x.com/jinzurei/status/2130035081465213424)
+  <br><a href="https://x.com/jinzurei/status/2130035081465213424"><img src="https://pbs.twimg.com/media/HY9nnhCakAAjnkb.jpg?name=orig" width="300"/></a>
+- This is the craziest community note I’ve ever seen in all my years - [Dec 5, 2026](https://x.com/jinzurei/status/2129250576680751134)
+  <br><a href="https://x.com/jinzurei/status/2129250576680751134"><img src="https://pbs.twimg.com/media/HYyeHRya4AAOqSI.jpg?name=orig" width="300"/></a>
+- AI can and will be a net good. - [Dec 4, 2026](https://x.com/jinzurei/status/2128882097704362066)
+  <br><a href="https://x.com/jinzurei/status/2128882097704362066"><img src="https://pbs.twimg.com/media/HYtOo8XW4AAmlk8.jpg?name=orig" width="300"/></a>
+- Original post: https://x.com/alibaba_qwen/status/2128672205282435077?a=KP-Ag8VxbeRtq5PTOVI&s=46 - [Dec 4, 2026](https://x.com/jinzurei/status/2128747794232160663)
+- Damn, this is crazy. Qwen4-35B-A3B just landed as a 35B/3B-active open-weight MoE with a native 1M context, and it is the smartest model under 150B on Artificial Analysis (Intelli… - [Dec 4, 2026](https://x.com/jinzurei/status/2128747673847316988)
+  <br><a href="https://x.com/jinzurei/status/2128747673847316988"><img src="https://pbs.twimg.com/media/HYrUpTaaAAA7MT_.jpg?name=orig" width="300"/></a>
+- Your timeline is a reflection of your mindset. Grateful for the circle of mutuals here. Watching you guys share your wins, struggles, and ideas pushes me to level up every single… - [Dec 3, 2026](https://x.com/jinzurei/status/2128289442821775396)
+  <br><a href="https://x.com/jinzurei/status/2128289442821775396"><img src="https://pbs.twimg.com/media/HYkz9srXYAASwMv.jpg?name=orig" width="300"/></a>
+- All roads lead to anthropomorphized AI anime girls, western man. - [Dec 1, 2026](https://x.com/jinzurei/status/2127609445270327478)
+  <br><a href="https://x.com/jinzurei/status/2127609445270327478"><img src="https://pbs.twimg.com/amplify_video_thumb/2127609430963638272/img/PC94ooMW9zmsV7hX.jpg" width="300"/></a>
+- Honesty in AI evals has been optional for too long. Labs still pick their own benchmarks and bury the results that aren’t viral. A transparent, independently run international sta… - [Nov 23, 2026](https://x.com/jinzurei/status/2124683623769288943)
+  <br><a href="https://x.com/jinzurei/status/2124683623769288943"><img src="https://pbs.twimg.com/media/HXxkfuUbsAAr2Yw.jpg?name=orig" width="300"/></a>
+- Open source MUST win, or this will be our world map. - [Nov 22, 2026](https://x.com/jinzurei/status/2124616065842094313)
+  <br><a href="https://x.com/jinzurei/status/2124616065842094313"><img src="https://pbs.twimg.com/media/HXwnDOlaEAAJw3w.jpg?name=orig" width="300"/></a>
 
 More at [@jinzurei](https://x.com/jinzurei)
 <!-- X-RECENT:END -->

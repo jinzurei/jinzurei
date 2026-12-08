@@ -13,22 +13,23 @@ of truth is `highlights.txt` in this repo: one post URL per line. Edit it
 (anything you add is rendered with full media on the next hourly run, or
 immediately via Actions > Update X sections > Run workflow).
 
-## Latest from X (automatic, needs a one-time feed setup)
+## Latest from X (automatic, already configured)
 
-X offers no free timeline API, so the recent-posts section reads an RSS
-feed of the account when configured:
+The recent-posts section reads an RSS feed of the timeline generated with
+<https://keep.md/tools/twitter-rss-feed> (no account needed):
 
-1. Go to <https://rss.app> (free tier works) and create a feed with source
-   URL `https://x.com/jinzurei`.
-2. In this repo, go to **Settings > Secrets and variables > Actions >
-   Variables** and add a repository variable `X_RECENT_FEED_URL` with the
-   RSS URL.
-3. Run the workflow once by hand (**Actions > Update X sections > Run
-   workflow**). After that it refreshes hourly, including any
-   images/video thumbnails from the posts.
+    https://keep.md/api/x-rss/jinzurei.xml?content=posts
 
-Until the variable is set, the section keeps its current content and the
-workflow leaves it alone.
+It is stored in the repository variable `X_RECENT_FEED_URL` (Settings >
+Secrets and variables > Actions > Variables). The workflow runs hourly and
+renders the 10 newest posts with images/video thumbnails via the fxtwitter
+API. Reposts of other people's posts are filtered out - only original
+posts by @jinzurei appear.
+
+Note: keep.md's free tier checks the X profile for new posts once every
+24 hours, so a brand-new post can take up to a day to appear in the feed.
+If the feed ever dies, create a fresh one at the same URL above (or any
+X-to-RSS service) and update the variable.
 
 ## Files
 

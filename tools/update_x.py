@@ -36,7 +36,14 @@ def fetch(url, timeout=20):
 def fx_status(status_id):
     try:
         data = json.loads(fetch(FX_URL.format(status_id)))
-        return data.get("tweet")
+        tweet = data.get("tweet")
+        if not tweet:
+            return None
+        author = (tweet.get("author") or {}).get("screen_name", "")
+        if author.lower() != "jinzurei":
+            print(f"info: status {status_id} is by @{author} (repost) - skipped")
+            return None
+        return tweet
     except Exception as e:
         print(f"warning: could not resolve status {status_id}: {e}")
         return None

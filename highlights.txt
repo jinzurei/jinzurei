@@ -1,10 +1,9 @@
 # X Highlights - one post URL per line.
-# The posts listed here are rendered (with images/video thumbnails, likes,
-# and dates) into the "X Highlights" section of README.md by
-# tools/update_x.py, which runs hourly via GitHub Actions.
-#
-# To change what shows up on the profile, just edit this list.
-# Example:
-# https://x.com/jinzurei/status/1234567890123456789
+# Rendered (with images/video thumbnails, likes, and dates) into the
+# "X Highlights" section of README.md by tools/update_x.py via the
+# hourly GitHub Actions workflow. Edit this list to change the section.
 
-https://x.com/jinzurei/status/2089431039823450473
+https://x.com/jinzurei/status/2130035081465213424
+https://x.com/jinzurei/status/2124616065842094313
+https://x.com/jinzurei/status/2128882097704362066
+https://x.com/jinzurei/status/2128747673847316988
