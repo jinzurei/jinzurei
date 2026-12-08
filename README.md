@@ -17,7 +17,7 @@
 
 ### About Me
 
-Artist & programmer with a professional background in **AI** - CS major working toward a career in AI/ML engineering. I build across the stack (Python, C#, JavaScript, WebGL, and more) and care about cognitive freedom, open tools, and technology that keeps people connected. Never doom, always bloom.
+Artist & programmer with a background in **AI** - CS major working toward a career in AI/ML engineering. I build across the stack (Python, C#, JavaScript, WebGL, and more) and care about cognitive freedom, open tools, and technology that keeps people connected. Never doom, always bloom.
 
 - Focus: **AI/ML, agents, and developer tooling**
 - Portfolio: **[tlivingston.io](https://tlivingston.io/)**
