@@ -16,20 +16,20 @@ RSS feed of the account. Creating the feed takes about 2 minutes:
    alternatives.)
 2. In this repo, go to **Settings → Secrets and variables → Actions →
    Variables** and add two *repository variables*:
-   - `X_RECENT_FEED_URL` — the RSS URL of the timeline feed
-   - `X_HIGHLIGHTS_FEED_URL` — the RSS URL of the highlights feed
+   - `X_RECENT_FEED_URL` - the RSS URL of the timeline feed
+   - `X_HIGHLIGHTS_FEED_URL` - the RSS URL of the highlights feed
 3. Run each workflow once by hand: **Actions → Update latest X posts → Run
    workflow** (same for highlights). After that they refresh on their own
    every hour.
 
 Until the variables are set, the workflows skip themselves and the README
-shows placeholder text — nothing breaks.
+shows placeholder text - nothing breaks.
 
 ## Files
 
-- `README.md` — the profile page itself
-- `.github/workflows/x-recent.yml` — hourly refresh of the 10 most recent posts
-- `.github/workflows/x-highlights.yml` — hourly refresh of highlighted posts
+- `README.md` - the profile page itself
+- `.github/workflows/x-recent.yml` - hourly refresh of the 10 most recent posts
+- `.github/workflows/x-highlights.yml` - hourly refresh of highlighted posts
 
 ## Theme notes
 

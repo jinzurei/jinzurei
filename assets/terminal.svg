@@ -1,0 +1,25 @@
+<svg width="820" height="360" viewBox="0 0 820 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated ASCII terminal intro">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace;font-size:14px;}</style>
+<rect x="10" y="10" width="800" height="340" rx="8" fill="#0d1117" stroke="#30363d"/>
+<rect x="10" y="10" width="800" height="34" rx="8" fill="#161b22"/>
+<rect x="10" y="27" width="800" height="17" fill="#161b22"/>
+<line x1="10" y1="44" x2="810" y2="44" stroke="#30363d"/>
+<circle cx="34" cy="27" r="6" fill="#ff5f57"/>
+<circle cx="54" cy="27" r="6" fill="#febc2e"/>
+<circle cx="74" cy="27" r="6" fill="#28c840"/>
+<text x="410.0" y="31" text-anchor="middle" fill="#8b949e" font-size="13">jinzurei@github: ~</text>
+<clipPath id="cmdClip"><rect x="30" y="40" width="0" height="30"><animate attributeName="width" values="0.00;8.43;16.86;25.29;33.72;42.15;50.58;59.01;67.44;75.87;84.30;92.73;101.16;109.59;118.02;126.45;134.88;143.31;151.74;160.17;168.60;177.03;185.46;193.89;202.32;210.75;219.18;227.61;236.04;244.47;252.90;261.33;269.76;278.19;286.62;295.05;299.05;0;0" keyTimes="0.0231;0.0275;0.0319;0.0363;0.0407;0.0451;0.0495;0.0538;0.0582;0.0626;0.0670;0.0714;0.0758;0.0802;0.0846;0.0890;0.0934;0.0978;0.1022;0.1066;0.1110;0.1154;0.1198;0.1242;0.1286;0.1330;0.1374;0.1418;0.1462;0.1505;0.1549;0.1593;0.1637;0.1681;0.1725;0.1769;0.945;0.950;1" calcMode="discrete" dur="13.0s" repeatCount="indefinite"/></rect></clipPath>
+<g clip-path="url(#cmdClip)"><text x="30" y="64" fill="#c9d1d9" xml:space="preserve">jinzurei@github:~$ whoami --verbose</text></g>
+<text x="30" y="102" fill="#58a6ff" opacity="0" xml:space="preserve">     ██╗██╗███╗   ██╗███████╗██╗   ██╗██████╗ ███████╗██╗<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2000;0.2040;0.945;0.950;1" dur="13.0s" repeatCount="indefinite"/></text>
+<text x="30" y="121" fill="#58a6ff" opacity="0" xml:space="preserve">     ██║██║████╗  ██║╚══███╔╝██║   ██║██╔══██╗██╔════╝██║<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2077;0.2117;0.945;0.950;1" dur="13.0s" repeatCount="indefinite"/></text>
+<text x="30" y="140" fill="#58a6ff" opacity="0" xml:space="preserve">     ██║██║██╔██╗ ██║  ███╔╝ ██║   ██║██████╔╝█████╗  ██║<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2154;0.2194;0.945;0.950;1" dur="13.0s" repeatCount="indefinite"/></text>
+<text x="30" y="159" fill="#58a6ff" opacity="0" xml:space="preserve">██   ██║██║██║╚██╗██║ ███╔╝  ██║   ██║██╔══██╗██╔══╝  ██║<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2231;0.2271;0.945;0.950;1" dur="13.0s" repeatCount="indefinite"/></text>
+<text x="30" y="178" fill="#58a6ff" opacity="0" xml:space="preserve">╚█████╔╝██║██║ ╚████║███████╗╚██████╔╝██║  ██║███████╗██║<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2308;0.2348;0.945;0.950;1" dur="13.0s" repeatCount="indefinite"/></text>
+<text x="30" y="197" fill="#58a6ff" opacity="0" xml:space="preserve"> ╚════╝ ╚═╝╚═╝  ╚═══╝╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝╚═╝<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2385;0.2425;0.945;0.950;1" dur="13.0s" repeatCount="indefinite"/></text>
+<text x="30" y="235" opacity="0" xml:space="preserve"><tspan fill="#3fb950">  role      </tspan><tspan fill="#c9d1d9">artist / programmer</tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2769;0.2809;0.945;0.950;1" dur="13.0s" repeatCount="indefinite"/></text>
+<text x="30" y="254" opacity="0" xml:space="preserve"><tspan fill="#3fb950">  founder   </tspan><tspan fill="#c9d1d9">Setun Labs</tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2923;0.2963;0.945;0.950;1" dur="13.0s" repeatCount="indefinite"/></text>
+<text x="30" y="273" opacity="0" xml:space="preserve"><tspan fill="#3fb950">  focus     </tspan><tspan fill="#c9d1d9">AI / ML - agents - dev tooling</tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3077;0.3117;0.945;0.950;1" dur="13.0s" repeatCount="indefinite"/></text>
+<text x="30" y="292" opacity="0" xml:space="preserve"><tspan fill="#3fb950">  motto     </tspan><tspan fill="#c9d1d9">"never doom, always bloom"</tspan><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3231;0.3271;0.945;0.950;1" dur="13.0s" repeatCount="indefinite"/></text>
+<text x="30" y="330" fill="#3fb950" opacity="0" xml:space="preserve">jinzurei@github:~$<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3538;0.3578;0.945;0.950;1" dur="13.0s" repeatCount="indefinite"/></text>
+<text x="185.7" y="330" fill="#58a6ff" opacity="0">█<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3538;0.3578;0.945;0.950;1" dur="13.0s" repeatCount="indefinite"/><animate attributeName="visibility" values="visible;hidden" dur="0.9s" repeatCount="indefinite" calcMode="discrete"/></text>
+</svg>

@@ -2,24 +2,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Jin%20%C2%B7%20jinzurei&fontSize=40&fontColor=c9d1d9&fontAlignY=32&desc=AI%20Practitioner%20%C2%B7%20CS%20Major%20%C2%B7%20Founder%20of%20Setun%20Labs&descAlignY=55&descSize=16&color=0:0d1117,100:1f6feb" width="100%" alt="Header"/>
 </div>
 
-```console
-jinzurei@github:~$ whoami --verbose
-
-     ██╗██╗███╗   ██╗███████╗██╗   ██╗██████╗ ███████╗██╗
-     ██║██║████╗  ██║╚══███╔╝██║   ██║██╔══██╗██╔════╝██║
-     ██║██║██╔██╗ ██║  ███╔╝ ██║   ██║██████╔╝█████╗  ██║
-██   ██║██║██║╚██╗██║ ███╔╝  ██║   ██║██╔══██╗██╔══╝  ██║
-╚█████╔╝██║██║ ╚████║███████╗╚██████╔╝██║  ██║███████╗██║
- ╚════╝ ╚═╝╚═╝  ╚═══╝╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝╚═╝
-
-  role      artist / programmer
-  founder   Setun Labs
-  focus     AI / ML - agents - dev tooling
-  motto     "never doom, always bloom"
-```
-
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=%24+whoami;jinzurei+-+artist+%2F+programmer;%24+current_focus;AI+%2F+ML+-+agents+-+dev+tooling;%24+founder_of;Setun+Labs;%24+motto;never+doom%2C+always+bloom" alt="Typing SVG"/></a>
+  <img src="https://raw.githubusercontent.com/jinzurei/jinzurei/main/assets/terminal.svg" width="820" alt="Animated ASCII terminal intro"/>
+</div>
 
   <p>
     <a href="https://tlivingston.io/"><img src="https://img.shields.io/badge/Portfolio-tlivingston.io-0d1117?style=for-the-badge&logo=google-chrome&logoColor=58a6ff" alt="Portfolio"/></a>
@@ -32,7 +17,7 @@ jinzurei@github:~$ whoami --verbose
 
 ### About Me
 
-Artist & programmer with a professional background in **AI** — CS major, founder of [Setun Labs](https://setunlabs.ai), and working toward a career in AI/ML engineering. I build across the stack (Python, C#, JavaScript, WebGL, and more) and care about cognitive freedom, open tools, and technology that keeps people connected. Never doom, always bloom.
+Artist & programmer with a professional background in **AI** - CS major, founder of [Setun Labs](https://setunlabs.ai), and working toward a career in AI/ML engineering. I build across the stack (Python, C#, JavaScript, WebGL, and more) and care about cognitive freedom, open tools, and technology that keeps people connected. Never doom, always bloom.
 
 - Focus: **AI/ML, agents, and developer tooling**
 - Portfolio: **[tlivingston.io](https://tlivingston.io/)**
@@ -97,13 +82,13 @@ Artist & programmer with a professional background in **AI** — CS major, found
 ### X Highlights
 
 <!-- X-HIGHLIGHTS:START -->
-*Live feed coming soon — follow [@jinzurei](https://x.com/jinzurei) in the meantime.*
+*Live feed coming soon - follow [@jinzurei](https://x.com/jinzurei) in the meantime.*
 <!-- X-HIGHLIGHTS:END -->
 
 ### Latest from X
 
 <!-- X-RECENT:START -->
-*Live feed coming soon — follow [@jinzurei](https://x.com/jinzurei) in the meantime.*
+*Live feed coming soon - follow [@jinzurei](https://x.com/jinzurei) in the meantime.*
 <!-- X-RECENT:END -->
 
 ---
