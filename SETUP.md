@@ -33,8 +33,9 @@ shows placeholder text - nothing breaks.
 
 ## Theme notes
 
-All colors follow GitHub dark mode: background `#0d1117`, accent `#58a6ff`,
-success `#3fb950`, text `#c9d1d9`. Cards come from
+All colors sit on GitHub dark mode backgrounds (`#0d1117`) with a custom
+two-tone palette sampled from the profile picture's heterochromia: teal
+`#2DD4BF` and ember orange `#F26B3A`, with near-white `#f0f6fc` text. Cards come from
 [github-readme-stats](https://github.com/anuraghazra/github-readme-stats)
 (`github_dark` theme), [streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats),
 [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg),

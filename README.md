@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Jin%20%C2%B7%20jinzurei&fontSize=40&fontColor=c9d1d9&fontAlignY=32&desc=AI%20Practitioner%20%C2%B7%20CS%20Major%20%C2%B7%20Founder%20of%20Setun%20Labs&descAlignY=55&descSize=16&color=0:0d1117,100:1f6feb" width="100%" alt="Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Jin%20%C2%B7%20jinzurei&fontSize=40&fontColor=f0f6fc&fontAlignY=32&desc=AI%20Practitioner%20%C2%B7%20CS%20Major%20%C2%B7%20Founder%20of%20Setun%20Labs&descAlignY=55&descSize=16&color=0:0D9488,100:C2410C" width="100%" alt="Header"/>
 </div>
 
 <div align="center">
@@ -7,7 +7,7 @@
 </div>
 
   <p>
-    <a href="https://tlivingston.io/"><img src="https://img.shields.io/badge/Portfolio-tlivingston.io-0d1117?style=for-the-badge&logo=google-chrome&logoColor=58a6ff" alt="Portfolio"/></a>
+    <a href="https://tlivingston.io/"><img src="https://img.shields.io/badge/Portfolio-tlivingston.io-0d1117?style=for-the-badge&logo=google-chrome&logoColor=2DD4BF" alt="Portfolio"/></a>
     <a href="https://x.com/jinzurei"><img src="https://img.shields.io/badge/X-@jinzurei-0d1117?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
     <img src="https://komarev.com/ghpvc/?username=jinzurei&style=for-the-badge&color=0d1117&label=PROFILE+VIEWS" alt="Profile views"/>
   </p>
@@ -57,10 +57,10 @@ Artist & programmer with a professional background in **AI** - CS major, founder
 
 <div align="center">
   <a href="https://github.com/jinzurei/digital-herbarium">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=jinzurei&repo=digital-herbarium&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="Digital Herbarium"/>
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=jinzurei&repo=digital-herbarium&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=2DD4BF&icon_color=F26B3A&text_color=f0f6fc" alt="Digital Herbarium"/>
   </a>
   <a href="https://github.com/jinzurei/librarians-shelf">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=jinzurei&repo=librarians-shelf&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="The Librarian's Shelf"/>
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=jinzurei&repo=librarians-shelf&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=2DD4BF&icon_color=F26B3A&text_color=f0f6fc" alt="The Librarian's Shelf"/>
   </a>
 </div>
 
@@ -69,12 +69,12 @@ Artist & programmer with a professional background in **AI** - CS major, founder
 ### GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=jinzurei&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" height="165" alt="GitHub stats"/>
-  <img src="https://streak-stats.demolab.com?user=jinzurei&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=3fb950&currStreakLabel=58a6ff" height="165" alt="GitHub streak"/>
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=jinzurei&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=2DD4BF&icon_color=F26B3A&text_color=f0f6fc" height="165" alt="GitHub stats"/>
+  <img src="https://streak-stats.demolab.com?user=jinzurei&theme=github-dark&hide_border=true&background=0d1117&ring=2DD4BF&fire=F26B3A&currStreakLabel=2DD4BF" height="165" alt="GitHub streak"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jinzurei&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" alt="Top languages"/>
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jinzurei&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=2DD4BF&text_color=f0f6fc&langs_count=8" alt="Top languages"/>
 </div>
 
 ---
@@ -94,5 +94,5 @@ Artist & programmer with a professional background in **AI** - CS major, founder
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:1f6feb,100:0d1117" width="100%" alt="Footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:C2410C,100:0D9488" width="100%" alt="Footer"/>
 </div>
