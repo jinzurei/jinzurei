@@ -81,7 +81,7 @@ Artist & programmer with a background in **AI** - CS major working toward a care
 ### X Highlights
 
 <!-- X-HIGHLIGHTS:START -->
-#### Hand Tracking Desktop Navigation
+#### Hand Tracking
 
 | [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="26"/>](https://x.com/jinzurei/status/2090312163558862884) **[Jin](https://x.com/jinzurei/status/2090312163558862884)** · [Aug 20, 2026](https://x.com/jinzurei/status/2090312163558862884) | [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="26"/>](https://x.com/jinzurei/status/2090151704075633057) **[Jin](https://x.com/jinzurei/status/2090151704075633057)** · [Aug 19, 2026](https://x.com/jinzurei/status/2090151704075633057) |
 | --- | --- |
