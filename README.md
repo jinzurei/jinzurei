@@ -55,6 +55,9 @@ Artist & programmer with a background in **AI** - CS major working toward a care
 ### Featured Projects
 
 <div align="center">
+  <a href="https://github.com/jinzurei/saint-inference-tuner">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=jinzurei&repo=saint-inference-tuner&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=2DD4BF&icon_color=F26B3A&text_color=f0f6fc" alt="Saint: regime-aware tuning layer for local inference"/>
+  </a>
   <a href="https://github.com/jinzurei/digital-herbarium">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=jinzurei&repo=digital-herbarium&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=2DD4BF&icon_color=F26B3A&text_color=f0f6fc" alt="Digital Herbarium"/>
   </a>
