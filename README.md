@@ -80,11 +80,11 @@ Artist & programmer with a background in **AI** - CS major working toward a care
 <!-- X-HIGHLIGHTS:START -->
 #### Hand Tracking
 
-| [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="26"/>](https://x.com/jinzurei/status/2090312163558862884) **[Jin](https://x.com/jinzurei/status/2090312163558862884)** · [Aug 20, 2026](https://x.com/jinzurei/status/2090312163558862884) | [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="26"/>](https://x.com/jinzurei/status/2090151704075633057) **[Jin](https://x.com/jinzurei/status/2090151704075633057)** · [Aug 19, 2026](https://x.com/jinzurei/status/2090151704075633057) |
-| --- | --- |
-| The future is now old man @XBOX | 2010 called. It wants its motion sensor back… so it can doomscroll in 2026. |
-| <a href="https://x.com/jinzurei/status/2090312163558862884"><img src="https://pbs.twimg.com/media/HQJHyRfbAAIfY8F.jpg?name=orig" width="360"/></a><br><a href="https://x.com/jinzurei/status/2090312163558862884"><img src="assets/x-media/2090312163558862884.gif" width="360"/></a> | <a href="https://x.com/jinzurei/status/2090151704075633057"><img src="assets/x-media/2090151704075633057.gif" width="360"/></a> |
-| <sub>[View post](https://x.com/jinzurei/status/2090312163558862884) · 9 likes · 0 reposts</sub> | <sub>[View post](https://x.com/jinzurei/status/2090151704075633057) · 8 likes · 1 reposts</sub> |
+| [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="26"/>](https://x.com/jinzurei/status/2090312163558862884) **[Jin](https://x.com/jinzurei/status/2090312163558862884)** · [Aug 20, 2026](https://x.com/jinzurei/status/2090312163558862884) |
+| --- |
+| The future is now old man @XBOX |
+| <a href="https://x.com/jinzurei/status/2090312163558862884"><img src="https://pbs.twimg.com/media/HQJHyRfbAAIfY8F.jpg?name=orig" width="360"/></a><br><a href="https://x.com/jinzurei/status/2090312163558862884"><img src="assets/x-media/2090312163558862884.gif" width="360"/></a> |
+| <sub>[View post](https://x.com/jinzurei/status/2090312163558862884) · 9 likes · 0 reposts</sub> |
 
 #### Deadlands
 
