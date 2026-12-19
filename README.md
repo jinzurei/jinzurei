@@ -92,7 +92,7 @@ Artist & programmer with a background in **AI** - CS major working toward a care
 | --- | --- |
 | I spent years mapping every culture’s answer to the same question: where does consciousness go after death? It’s still unfinished. So far: • 1,374 afterlife traditions • 3,189 distinct realms • 12,000+ connections Bigge… | I've been quietly building a context graph for my phenomenology + history research. 10k+ nodes, rendered as a 3D genealogical bowl you can orbit and a 15,000-year timeline where parallels between traditions are directio… |
 | <a href="https://x.com/jinzurei/status/2088322617925370160"><img src="https://pbs.twimg.com/media/HPsxTWvbcAAqCIc.jpg?name=orig" width="360"/></a><br><a href="https://x.com/jinzurei/status/2088322617925370160"><img src="assets/x-media/2088322617925370160.gif" width="360"/></a> | <a href="https://x.com/jinzurei/status/2087982150461390888"><img src="assets/x-media/2087982150461390888.gif" width="360"/></a> |
-| <sub>[View post](https://x.com/jinzurei/status/2088322617925370160) · 4 likes · 0 reposts</sub> | <sub>[View post](https://x.com/jinzurei/status/2087982150461390888) · 2 likes · 0 reposts</sub> |
+| <sub>[View post](https://x.com/jinzurei/status/2088322617925370160) · 5 likes · 0 reposts</sub> | <sub>[View post](https://x.com/jinzurei/status/2087982150461390888) · 2 likes · 0 reposts</sub> |
 
 #### NieR OS
 
