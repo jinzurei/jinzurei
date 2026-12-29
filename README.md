@@ -110,14 +110,6 @@ Artist & programmer with a background in **AI** - CS major working toward a care
 | <a href="https://x.com/jinzurei/status/2122905235794567571"><img src="assets/x-media/2122905235794567571_photos.gif" width="360"/></a> |
 | <sub>[View post](https://x.com/jinzurei/status/2122905235794567571) · 14 likes · 0 reposts</sub> |
 
-#### Local Video Generation
-
-| [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="26"/>](https://x.com/jinzurei/status/2127609445270327478) **[Jin](https://x.com/jinzurei/status/2127609445270327478)** · [Dec 1, 2026](https://x.com/jinzurei/status/2127609445270327478) |
-| --- |
-| All roads lead to anthropomorphized AI anime girls, western man. |
-| <a href="https://x.com/jinzurei/status/2127609445270327478"><img src="assets/x-media/2127609445270327478.gif" width="360"/></a> |
-| <sub>[View post](https://x.com/jinzurei/status/2127609445270327478) · 3 likes · 1 reposts</sub> |
-
 #### LoRa
 
 | [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="26"/>](https://x.com/jinzurei/status/2122152738218016811) **[Jin](https://x.com/jinzurei/status/2122152738218016811)** · [Nov 16, 2026](https://x.com/jinzurei/status/2122152738218016811) |
