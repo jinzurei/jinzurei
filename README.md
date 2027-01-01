@@ -88,11 +88,11 @@ Artist & programmer with a background in **AI** - CS major working toward a care
 
 #### Deadlands
 
-| [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="26"/>](https://x.com/jinzurei/status/2088322617925370160) **[Jin](https://x.com/jinzurei/status/2088322617925370160)** · [Aug 14, 2026](https://x.com/jinzurei/status/2088322617925370160) |
-| --- |
-| I spent years mapping every culture’s answer to the same question: where does consciousness go after death? It’s still unfinished. So far: • 1,374 afterlife traditions • 3,189 distinct realms • 12,000+ connections Bigge… |
-| <a href="https://x.com/jinzurei/status/2088322617925370160"><img src="https://pbs.twimg.com/media/HPsxTWvbcAAqCIc.jpg?name=orig" width="360"/></a><br><a href="https://x.com/jinzurei/status/2088322617925370160"><img src="assets/x-media/2088322617925370160.gif" width="360"/></a> |
-| <sub>[View post](https://x.com/jinzurei/status/2088322617925370160) · 5 likes · 0 reposts</sub> |
+| [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="26"/>](https://x.com/jinzurei/status/2088322617925370160) **[Jin](https://x.com/jinzurei/status/2088322617925370160)** · [Aug 14, 2026](https://x.com/jinzurei/status/2088322617925370160) | [<img src="https://pbs.twimg.com/profile_images/1513066690862809099/BLJT6BOU_200x200.jpg" width="26"/>](https://x.com/jinzurei/status/2087982150461390888) **[Jin](https://x.com/jinzurei/status/2087982150461390888)** · [Aug 13, 2026](https://x.com/jinzurei/status/2087982150461390888) |
+| --- | --- |
+| I spent years mapping every culture’s answer to the same question: where does consciousness go after death? It’s still unfinished. So far: • 1,374 afterlife traditions • 3,189 distinct realms • 12,000+ connections Bigge… | I've been quietly building a context graph for my phenomenology + history research. 10k+ nodes, rendered as a 3D genealogical bowl you can orbit and a 15,000-year timeline where parallels between traditions are directio… |
+| <a href="https://x.com/jinzurei/status/2088322617925370160"><img src="https://pbs.twimg.com/media/HPsxTWvbcAAqCIc.jpg?name=orig" width="360"/></a><br><a href="https://x.com/jinzurei/status/2088322617925370160"><img src="assets/x-media/2088322617925370160.gif" width="360"/></a> | <a href="https://x.com/jinzurei/status/2087982150461390888"><img src="https://pbs.twimg.com/amplify_video_thumb/2087973555841732608/img/FYY5B4aG4x3sIjSk.jpg" width="360"/></a> |
+| <sub>[View post](https://x.com/jinzurei/status/2088322617925370160) · 5 likes · 0 reposts</sub> | <sub>[View post](https://x.com/jinzurei/status/2087982150461390888) · 2 likes · 0 reposts</sub> |
 
 #### NieR OS
 
